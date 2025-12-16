@@ -80,7 +80,7 @@ During decoding, the same string must be entered — otherwise decoding fails.
 
 ## 👨‍💻 Author
 
-Nikhil Malashetti
+SANDEEP HOSMANI
 
 ---
 
